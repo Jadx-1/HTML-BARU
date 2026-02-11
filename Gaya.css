@@ -1,0 +1,67 @@
+  .box {
+    width: 200px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    transition: box-shadow 0.3s ease;
+  }
+
+  .box:hover {
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+  }
+
+  .gray {
+    color: grey;
+  }
+  .Body-text {
+    text-align: left;
+    margin-left: 220px;
+    font-size: 25px; 
+    font-family: 'Roboto',sans-serif
+
+  }
+  .Sub-text{
+    margin-left: -35px;
+  }
+
+  .lock {
+  border: 1px solid #ccc;
+  background-color: #f2f2f2;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: monospace;
+  color: skyblue;
+  }
+
+  .sky {
+    color: skyblue;
+  }
+
+  .yt {
+  display: block;      
+  margin: 0 auto;      
+  width: 600px;
+  height: 400px;
+  width: 560;
+  height: 315;
+  }
+
+  .container {
+  padding: 20px 40px;
+}
+
+.section-title {
+  color: orangered;
+  font-weight: bold;
+  font-size: 18px;
+  margin-left: 400px;
+}
+
+.isi {
+  color: orangered;
+  margin-left: 410px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+  
